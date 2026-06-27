@@ -1,0 +1,14 @@
+/* *{
+    padding: 0px;
+    margin: 0px;
+} */
+
+.box{
+    width: 200px;
+    height: 100px;
+    background-color: aqua;
+  
+    /* padding-top: 20px; */
+    margin: 10px auto;    
+
+}

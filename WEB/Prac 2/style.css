@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: grey;
+}
+
+.box{
+    max-width: 600px;
+    height: 500px;
+    padding: 30px;
+    margin: 0 auto;
+    margin-top: 20px;
+    background-color: bisque;
+    border-radius: 10px;
+    /* text-align: center; */
+}
+
+.elements{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit , minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.field{
+    display: flex;
+    flex-direction: column;
+}
+
+.field-address{
+    grid-column: 1 / span 2;
+}
+
+.field-address textarea{
+    width: 100%;
+}
+
+.button{
+    display: flex;
+    justify-content: end;
+    margin-top: 40px;
+}
+
+.button input{
+    padding: 5px 20px;
+    border-radius: 10px;
+    background-color: rgb(161, 155, 150);
+    font-weight: 500;
+    color: rgb(2, 0, 0);
+}
