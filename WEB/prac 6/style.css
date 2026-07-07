@@ -1,0 +1,25 @@
+.calculator{
+    width: max-content;
+}
+
+.main{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    padding: 10px;
+    background-color: bisque;
+    border: none;
+    border-radius: 15px;
+}
+
+.display{
+    width: 100%;
+}
+
+button{
+    width: 100px;
+    height: 100px;
+    border: none;
+    border-radius: 20px;
+}
+
